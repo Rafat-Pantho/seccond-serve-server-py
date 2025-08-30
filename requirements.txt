@@ -1,0 +1,26 @@
+# Core Flask framework
+Flask==2.2.5
+Flask-CORS==4.0.0
+
+# MySQL database connector
+mysql-connector-python==8.1.0
+PyMySQL==1.1.0
+
+# Configuration management
+python-dotenv==1.0.0
+
+# Request handling and validation
+Werkzeug==2.2.3
+
+# Date and time handling
+python-dateutil==2.8.2
+
+# Logging
+colorlog==6.7.0
+
+# Development and testing
+pytest==7.4.2
+pytest-flask==1.2.0
+
+# Optional: For better error handling
+marshmallow==3.20.1
